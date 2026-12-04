@@ -1,44 +1,48 @@
-# 첨부 상자 모양 미리 보기 (작업 지시 시험용)
+# test
 
-## 가 · 한 줄에 두 상자
-
-📎 첨부 ① 개춘기 정면(강아지 모양 기준)
+📎 three
 
 <table><tr><td>
 
 ```
-기준그림/강아지/golden-new-teen-front.png
+a/b/one.png
 ```
 
 </td><td>
 
 ```
-golden-new-teen-front.png
+one.png
+```
+
+</td></tr>
+<tr><td>
+
+```
+a/b/two.jpg
+```
+
+</td><td>
+
+```
+two.jpg
+```
+
+</td></tr>
+<tr><td>
+
+```
+a/c/three.jpg
+```
+
+</td><td>
+
+```
+three.jpg
 ```
 
 </td></tr></table>
 
-📋 지시문
-
-## 나 · 위아래 두 상자(이름표 줄 없이)
-
-📎 첨부 ① 개춘기 정면(강아지 모양 기준)
+📋 next
 ```
-기준그림/강아지/golden-new-teen-front.png
+text
 ```
-```
-golden-new-teen-front.png
-```
-📋 지시문
-
-## 다 · 지금 그대로
-
-📎 첨부 ① 개춘기 정면(강아지 모양 기준)
-```
-기준그림/강아지/golden-new-teen-front.png
-```
-📎 파일 이름만
-```
-golden-new-teen-front.png
-```
-📋 지시문
