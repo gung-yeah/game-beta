@@ -1,0 +1,1 @@
+var e=new URL(`hand-finger-CqDl6xl5.webp`,import.meta.url).href;export{e as t};

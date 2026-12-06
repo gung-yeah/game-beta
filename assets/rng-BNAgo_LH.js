@@ -1,0 +1,1 @@
+var e=class{state;constructor(e){this.state=e}next(){this.state=this.state+1831565813>>>0;let e=this.state;return e=Math.imul(e^e>>>15,e|1),e^=e+Math.imul(e^e>>>7,e|61),((e^e>>>14)>>>0)/4294967296}shuffle(e){let t=e.slice();for(let e=t.length-1;e>0;e--){let n=Math.floor(this.next()*(e+1)),r=t[e];t[e]=t[n],t[n]=r}return t}};export{e as t};
