@@ -1,0 +1,1 @@
+var e=new URL(`play-walk-beach-crab-BNPF8lQq.webp`,import.meta.url).href;export{e as t};
