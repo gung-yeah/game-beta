@@ -1,0 +1,1 @@
+var e=new URL(`deco-cat-DE_KV72Z.webp`,import.meta.url).href;export{e as t};
