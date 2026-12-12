@@ -1,1 +1,0 @@
-var e=new URL(`calendar-Cln07vMW.webp`,import.meta.url).href;export{e as t};
