@@ -1,0 +1,1 @@
+var e=new URL(`slipper-CGPwnDGh.webp`,import.meta.url).href,t=new URL(`vaccine-DB79pkl-.webp`,import.meta.url).href;export{e as n,t};
