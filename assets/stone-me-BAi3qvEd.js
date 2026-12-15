@@ -1,0 +1,1 @@
+var e=new URL(`stone-me-DQWPLWzr.webp`,import.meta.url).href;export{e as t};
