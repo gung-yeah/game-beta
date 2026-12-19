@@ -1,1 +1,674 @@
-[{"id": "ball", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "bark", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "blep", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "bonk", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "boop", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "bow", "grade": "좋음", "view": "qfront", "kind": "one", "note": ""}, {"id": "breathe", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "breathe-torso", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "butterfly", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "cry", "grade": "좋음", "view": "front", "kind": "one", "note": " · 게임 자료(--mw)를 쓰면 가운데 칸 옷이 숨겨져 오히려 덜 좋음 → 쓰지 않음"}, {"id": "doze", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "drink-side", "grade": "좋음", "view": "side", "kind": "one", "note": ""}, {"id": "earflap", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "ears", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "ears-b", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "eat-side", "grade": "좋음", "view": "side", "kind": "one", "note": ""}, {"id": "howl", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "kiss", "grade": "좋음", "view": "front", "kind": "one", "note": "강아지가 다가와 커져도 따라감"}, {"id": "lookback", "grade": "좋음", "view": "front", "kind": "turn", "note": ""}, {"id": "mope", "grade": "좋음", "view": "qfront", "kind": "one", "note": ""}, {"id": "mope-b", "grade": "좋음", "view": "front", "kind": "one", "note": "Flow 옷 · 게임 자료 안 씀"}, {"id": "pant", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "pant-side", "grade": "좋음", "view": "side", "kind": "one", "note": ""}, {"id": "playbow", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "plead", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "point", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "posture", "grade": "좋음", "view": "front", "kind": "one", "note": "정면 앉기·엎드리기"}, {"id": "pull-side", "grade": "좋음", "view": "side", "kind": "one", "note": ""}, {"id": "search", "grade": "좋음", "view": "front", "kind": "turn", "note": ""}, {"id": "shake", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "sleep", "grade": "좋음", "view": "front", "kind": "one", "note": "엎드려 잠 — 옷이 가슴 앞에"}, {"id": "snap", "grade": "좋음", "view": "front", "kind": "hide", "note": ""}, {"id": "sniff-side", "grade": "좋음", "view": "side", "kind": "one", "note": ""}, {"id": "stretch", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "sulk", "grade": "좋음", "view": "front", "kind": "turn", "note": ""}, {"id": "surprise", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "swish", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "talk", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "tilt", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "tug-side", "grade": "좋음", "view": "side", "kind": "one", "note": ""}, {"id": "waitok", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "yawn", "grade": "좋음", "view": "front", "kind": "one", "note": ""}, {"id": "bliss", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "bow-b", "grade": "살핌", "view": "front", "kind": "one", "note": "고개 숙인 칸에서 옷이 거의 가려짐(자연스러움)"}, {"id": "brace", "grade": "살핌", "view": "front", "kind": "one", "note": "게임 자료로 머리를 옷 앞에 → 얼굴 덮음 없어짐"}, {"id": "care-nail", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "care-paw", "grade": "살핌", "view": "front", "kind": "one", "note": "든 앞발을 따라 소매가 조금 늘어남(paw보다 가벼움)"}, {"id": "care-teeth", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "care-teeth-no", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "catch-air", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "clap", "grade": "살핌", "view": "qfront", "kind": "one", "note": "3/4 옷 그림 · 전에 깨짐으로 본 것은 게임이 안 쓰는 남은 칸(-0·-1)이 섞인 탓"}, {"id": "dig", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "dizzy", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "droop", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "eyewipe", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "facepaw", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "flop", "grade": "살핌", "view": "front", "kind": "hide", "note": ""}, {"id": "flower", "grade": "살핌", "view": "front", "kind": "turn", "note": "작은 조각 몇 칸"}, {"id": "flowermouth", "grade": "살핌", "view": "front", "kind": "hide", "note": ""}, {"id": "fresh", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "greet", "grade": "살핌", "view": "front", "kind": "one", "note": "몸통 테두리로 꼬리 끌림 줄어듦"}, {"id": "grin", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "groom", "grade": "살핌", "view": "front", "kind": "hide", "note": ""}, {"id": "guilty", "grade": "살핌", "view": "front", "kind": "hide", "note": ""}, {"id": "hiccup", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "hop", "grade": "살핌", "view": "front", "kind": "one", "note": "다리 쪽 조금 끌림"}, {"id": "huh", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "jitter", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "jump", "grade": "살핌", "view": "front", "kind": "one", "note": "뛰어오른 칸에서 앞발이 밑단 뒤로"}, {"id": "lick", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "lovey", "grade": "살핌", "view": "front", "kind": "one", "note": "꼬리 쪽 조금 끌림"}, {"id": "nosetreat", "grade": "살핌", "view": "back", "kind": "hide", "note": ""}, {"id": "paw-b", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "pawlook", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "pawshake", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "peek", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "posture-side", "grade": "살핌", "view": "side", "kind": "one", "note": ""}, {"id": "pounce", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "relief", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "salute", "grade": "살핌", "view": "qfront", "kind": "one", "note": "경례하는 앞발이 옷 뒤로 들어감"}, {"id": "salute-b", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "scratch", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "shy", "grade": "살핌", "view": "front", "kind": "one", "note": "Flow 옷으로 엎드린 몸에 자연스럽게"}, {"id": "sitproud", "grade": "살핌", "view": "front", "kind": "one", "note": "꼬리 쪽으로 옷이 한 칸 끌림"}, {"id": "slipsplay", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "sneeze", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "sniff", "grade": "살핌", "view": "front", "kind": "one", "note": "고개 숙인 구간은 게임 규칙대로 옷 숨김(흐려짐)"}, {"id": "star", "grade": "살핌", "view": "front", "kind": "turn", "note": ""}, {"id": "stomp", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "toy", "grade": "살핌", "view": "front", "kind": "one", "note": "문 장난감 구간은 게임 규칙대로 옷 숨김"}, {"id": "trophy", "grade": "살핌", "view": "front", "kind": "one", "note": "트로피가 옷 앞으로"}, {"id": "trophy-b", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "wag", "grade": "살핌", "view": "qfront", "kind": "one", "note": "3/4 옷 그림으로 맞음(Flow) — 꼬리 쪽 끌림 한두 칸"}, {"id": "wag-b", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "wait-side", "grade": "살핌", "view": "side", "kind": "one", "note": ""}, {"id": "wave", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "yum", "grade": "살핌", "view": "qfront", "kind": "one", "note": "3/4 옷 그림"}, {"id": "yum-b", "grade": "살핌", "view": "front", "kind": "one", "note": ""}, {"id": "bang", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "catch", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "chew", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "clap-b", "grade": "깨짐", "view": "front", "kind": "one", "note": "앉으며 다리·꼬리 쪽으로 번짐"}, {"id": "crosspaws", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "dash", "grade": "깨짐", "view": "front", "kind": "turn", "note": "정면 → 옆으로 달림"}, {"id": "dream", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "flinch", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "heart", "grade": "깨짐", "view": "front", "kind": "one", "note": "정면 → 옆으로 돎"}, {"id": "napwake", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "paw", "grade": "깨짐", "view": "front", "kind": "one", "note": "든 앞발을 따라 소매가 길게 번짐"}, {"id": "prance", "grade": "깨짐", "view": "front", "kind": "one", "note": "몸을 틀며 뜀"}, {"id": "roll", "grade": "깨짐", "view": "qfront", "kind": "hide", "note": ""}, {"id": "roll-b", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "spin", "grade": "깨짐", "view": "front", "kind": "hide", "note": ""}, {"id": "wiggle", "grade": "깨짐", "view": "front", "kind": "turn", "note": "뒤로 돎"}]
+{
+"outfits": [
+"hoodie_pink",
+"test_partyhat",
+"test_ribbon"
+],
+"clips": [
+{
+"id": "walk-back",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-d112",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-d157",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-d22",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-d67",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-front",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-qback",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-qfront",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "walk-side",
+"kind": "walk",
+"grade": "ok"
+},
+{
+"id": "still-golden-back-lie",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-back-sit",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-front-lie",
+"kind": "still",
+"grade": "hide"
+},
+{
+"id": "still-golden-front-sit",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-qback-lie",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-qback-sit",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-qfront-lie",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-qfront-sit",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-side-lie",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "still-golden-side-sit",
+"kind": "still",
+"grade": "ok"
+},
+{
+"id": "m-ball",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-bang",
+"kind": "hide",
+"grade": "part"
+},
+{
+"id": "m-bark",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-blep",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-bliss",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-bonk",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-boop",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-bow",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-bow-b",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-brace",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-breathe",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-breathe-torso",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-butterfly",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-care-nail",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-care-paw",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-care-teeth",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-care-teeth-no",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-catch",
+"kind": "hide",
+"grade": "part"
+},
+{
+"id": "m-catch-air",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-chew",
+"kind": "hide",
+"grade": "hide"
+},
+{
+"id": "m-clap",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-clap-b",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-crosspaws",
+"kind": "hide",
+"grade": "ok"
+},
+{
+"id": "m-cry",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-dash",
+"kind": "turn",
+"grade": "part"
+},
+{
+"id": "m-dig",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-dizzy",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-doze",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-dream",
+"kind": "hide",
+"grade": "hide"
+},
+{
+"id": "m-drink-side",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-droop",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-earflap",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-ears",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-ears-b",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-eat-side",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-eyewipe",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-facepaw",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-flinch",
+"kind": "hide",
+"grade": "part"
+},
+{
+"id": "m-flop",
+"kind": "hide",
+"grade": "hide"
+},
+{
+"id": "m-flower",
+"kind": "turn",
+"grade": "part"
+},
+{
+"id": "m-flowermouth",
+"kind": "hide",
+"grade": "ok"
+},
+{
+"id": "m-fresh",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-greet",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-grin",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-groom",
+"kind": "hide",
+"grade": "ok"
+},
+{
+"id": "m-guilty",
+"kind": "hide",
+"grade": "ok"
+},
+{
+"id": "m-heart",
+"kind": "seg",
+"grade": "ok"
+},
+{
+"id": "m-hiccup",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-hop",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-howl",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-huh",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-jitter",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-jump",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-kiss",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-lick",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-lookback",
+"kind": "turn",
+"grade": "part"
+},
+{
+"id": "m-lovey",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-mope",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-mope-b",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-napwake",
+"kind": "hide",
+"grade": "part"
+},
+{
+"id": "m-nosetreat",
+"kind": "hide",
+"grade": "part"
+},
+{
+"id": "m-pant",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-pant-side",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-paw",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-paw-b",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-pawlook",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-pawshake",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-peek",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-playbow",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-plead",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-point",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-posture",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-posture-side",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-pounce",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-prance",
+"kind": "seg",
+"grade": "ok"
+},
+{
+"id": "m-pull-side",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-relief",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-roll",
+"kind": "hide",
+"grade": "hide"
+},
+{
+"id": "m-roll-b",
+"kind": "hide",
+"grade": "part"
+},
+{
+"id": "m-salute",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-salute-b",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-scratch",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-search",
+"kind": "turn",
+"grade": "ok"
+},
+{
+"id": "m-shake",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-shy",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-sitproud",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-sleep",
+"kind": "one",
+"grade": "hide"
+},
+{
+"id": "m-slipsplay",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-snap",
+"kind": "hide",
+"grade": "ok"
+},
+{
+"id": "m-sneeze",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-sniff",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-sniff-side",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-spin",
+"kind": "hide",
+"grade": "ok"
+},
+{
+"id": "m-star",
+"kind": "turn",
+"grade": "ok"
+},
+{
+"id": "m-stomp",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-stretch",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-sulk",
+"kind": "turn",
+"grade": "ok"
+},
+{
+"id": "m-surprise",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-swish",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-talk",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-tilt",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-toy",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-trophy",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-trophy-b",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-tug-side",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-wag",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-wag-b",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-wait-side",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-waitok",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-wave",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-wiggle",
+"kind": "turn",
+"grade": "part"
+},
+{
+"id": "m-yawn",
+"kind": "one",
+"grade": "ok"
+},
+{
+"id": "m-yum",
+"kind": "one",
+"grade": "part"
+},
+{
+"id": "m-yum-b",
+"kind": "one",
+"grade": "part"
+}
+]
+}

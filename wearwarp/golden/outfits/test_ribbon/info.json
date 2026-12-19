@@ -1,0 +1,1 @@
+{"id": "test_ribbon", "layer": "head", "views": ["front", "qfront", "side", "qback", "back", "fsit", "qsit", "ssit", "qlie", "slie"], "test": true, "pad": {"front": [82, 116], "qfront": [121, 99], "side": [128, 96], "qback": [100, 96], "back": [77, 96], "fsit": [73, 95], "qsit": [101, 96], "ssit": [93, 85], "flie": [105, 80], "qlie": [110, 88], "slie": [133, 83]}}
