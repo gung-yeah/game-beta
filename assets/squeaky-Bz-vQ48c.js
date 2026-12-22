@@ -1,0 +1,1 @@
+var e=new URL(`squeaky-BJeyD40j.webp`,import.meta.url).href;export{e as t};
