@@ -1,0 +1,1 @@
+import{An as e,Dn as t}from"./main-3ivfPBR4.js";function n(n,r){let i=e(r);i.current=r,t(()=>{if(!n)return;let e=0,t=performance.now(),r=n=>{let a=(n-t)/1e3;t=n,i.current(a),e=requestAnimationFrame(r)};return e=requestAnimationFrame(r),()=>cancelAnimationFrame(e)},[n])}export{n as t};

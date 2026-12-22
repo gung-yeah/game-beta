@@ -1,0 +1,1 @@
+var e=.1,t=()=>({acc:0});function n(t,n=e){return t>0?Math.min(n,t):0}function r(t,n,r,i=e){if(!(n>0)||!(r>0))return 0;let a=Math.min(i,n),o=Math.round(a/r);o>=1&&Math.abs(a-o*r)<=25e-5&&(a=o*r),t.acc+=a;let s=Math.floor(t.acc/r+1e-6);return t.acc-=s*r,t.acc<0&&(t.acc=0),s}export{t as n,r,n as t};
