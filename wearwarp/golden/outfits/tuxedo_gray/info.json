@@ -1,1 +1,1 @@
-{"id": "tuxedo_gray", "layer": "body", "views": ["front", "qfront", "side", "qback", "back", "fsit", "qsit", "ssit", "qlie", "slie"]}
+{"id":"tuxedo_gray","layer":"body","views":["front","qfront","side","qback","back","fsit","qsit","ssit","qlie","slie"],"heads":["front","qfront","side","back","fsit","qsit","ssit","qlie","slie"],"show":["m-catch","m-eyewipe","m-flowermouth","m-groom","m-nosetreat","m-paw","m-posture","m-trophy-b","m-wag-b","m-wave"],"hide":["m-cry"]}
