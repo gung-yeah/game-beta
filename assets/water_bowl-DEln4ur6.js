@@ -1,0 +1,1 @@
+var e=new URL(`water_bowl-DP9rDzQn.webp`,import.meta.url).href;export{e as t};
