@@ -8,5 +8,8 @@
   "spin": 47,
   "walk-back": 30,
   "walk-side": 28
+ },
+ "none": {
+  "spin": 47
  }
 }
