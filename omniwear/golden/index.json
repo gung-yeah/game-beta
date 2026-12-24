@@ -40,19 +40,39 @@
   "walk-side": 28
  },
  "pirate_vest": {
+  "dive": 44,
+  "jump": 28,
   "m-breathe": 48,
+  "m-eat-side": 113,
+  "m-jump": 73,
+  "m-lick": 43,
+  "m-posture": 59,
   "m-shake": 35,
+  "m-sniff-side": 81,
+  "m-tilt": 45,
+  "m-wag-b": 73,
   "run-back": 15,
   "run-qfront": 17,
   "run-side": 17,
+  "sleep": 64,
+  "slide": 69,
   "spin": 47,
+  "swim": 21,
+  "under": 24,
   "walk-back": 30,
+  "walk-qfront": 24,
   "walk-side": 28
  },
  "raincoat": {
   "walk-side": 28
  },
  "tuxedo_gray": {
+  "walk-side": 28
+ },
+ "wizard_cape": {
+  "m-shake": 35,
+  "spin": 47,
+  "walk-back": 30,
   "walk-side": 28
  }
 }

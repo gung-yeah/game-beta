@@ -1,0 +1,185 @@
+{
+ "_doc": "(12-22 K-655 · D-1401) 세계 10 「동화 나라」 장소 — 숨긴 채(주소 손잡이로만 붙음 · src/ui-web/world9.ts · world10.ts). scripts/k655-maps.py install이 만든다(data/puzzle/pending/places.json의 w10 + 지도 img·aspect). 기본으로 켜는 것은 대표님 확인·퍼즐 전체 시험 뒤 본 세션이.",
+ "places": [
+  {
+   "id": "witch-forest",
+   "world": "w10",
+   "name": "마녀의 숲",
+   "icon": "🧹",
+   "from": 8051,
+   "to": 8100,
+   "rule": "구름·불 켜기·꿀·코끝 찾기·굴다리 짝문·세 장 돌봄 여정·코도장",
+   "sheets": [],
+   "enter": "버섯 집 지붕이 빨갛네!",
+   "challenge": "🧹 빗자루와 마법책을 보고 보라 탑에 가자!",
+   "sticker": {
+    "name": "보라 마법 숲",
+    "desc": "{name}가 버섯 집을 찾아!"
+   },
+   "img": "tall-witch-forest",
+   "aspect": 7.1109
+  },
+  {
+   "id": "dragon-nest",
+   "world": "w10",
+   "name": "용의 둥지",
+   "icon": "🐉",
+   "from": 8101,
+   "to": 8150,
+   "rule": "알·큰 뼈다귀·상자·방석으로 초대·보송 수건·짝꿍 양말·코도장",
+   "sheets": [],
+   "enter": "알록달록 용 알이 있어!",
+   "challenge": "🐉 보석과 온천을 지나 아기 용을 만나자!",
+   "sticker": {
+    "name": "아기 용 둥지",
+    "desc": "{name}가 잠든 아기 용을 봐!"
+   },
+   "img": "tall-dragon-nest",
+   "aspect": 7.1109
+  },
+  {
+   "id": "fairy-garden",
+   "world": "w10",
+   "name": "요정 정원",
+   "icon": "🧚",
+   "from": 8151,
+   "to": 8200,
+   "rule": "잔디·물감·풍선·솔질 쿠션·접힌 산책 깔개·세 갈래 칭찬·코도장",
+   "sheets": [],
+   "enter": "찻주전자 모양 집이야!",
+   "challenge": "🧚 이슬 샘과 꽃 미로를 지나 궁전에 가자!",
+   "sticker": {
+    "name": "요정 꽃 궁전",
+    "desc": "{name}가 꽃길을 찾아냈어!"
+   },
+   "img": "tall-fairy-garden",
+   "aspect": 7.1109
+  },
+  {
+   "id": "treasure-island",
+   "world": "w10",
+   "name": "보물섬",
+   "icon": "🏝️",
+   "from": 8201,
+   "to": 8250,
+   "rule": "케이지·모래·상자·굴다리 짝문·코끝 찾기·세 장 돌봄 여정·코도장",
+   "sheets": [],
+   "enter": "야자수 아래 지도가 놓였어!",
+   "challenge": "🏝️ 동굴과 나침반을 지나 보물 상자를 찾자!",
+   "sticker": {
+    "name": "보물섬 탐험",
+    "desc": "{name}가 보물 상자를 발견해!"
+   },
+   "img": "tall-treasure-island",
+   "aspect": 7.1109
+  },
+  {
+   "id": "cloud-castle",
+   "world": "w10",
+   "name": "구름 위 성",
+   "icon": "☁️",
+   "from": 8251,
+   "to": 8300,
+   "rule": "구름·바람·종·벌렁 귀방석·짝꿍 양말·보송 수건·코도장",
+   "sheets": [],
+   "enter": "구름이 푹신한 솜 같아!",
+   "challenge": "☁️ 별 우물과 구름 열차를 지나 성에 가자!",
+   "sticker": {
+    "name": "구름 성 산책",
+    "desc": "{name}가 구름길을 걸었어!"
+   },
+   "img": "tall-cloud-castle",
+   "aspect": 7.1109
+  },
+  {
+   "id": "sea-palace",
+   "world": "w10",
+   "name": "바다 밑 궁전",
+   "icon": "🐚",
+   "from": 8301,
+   "to": 8350,
+   "rule": "물웅덩이·얼음·모래·굴다리 짝문·솔질 쿠션·방석으로 초대·코도장",
+   "sheets": [],
+   "enter": "조개가 반짝이며 열려!",
+   "challenge": "🐚 산호 정원과 극장을 지나 궁전에 가자!",
+   "sticker": {
+    "name": "진주빛 바다",
+    "desc": "{name}가 산호를 구경했어!"
+   },
+   "img": "tall-sea-palace",
+   "aspect": 7.1109
+  },
+  {
+   "id": "candy-village",
+   "world": "w10",
+   "name": "사탕 마을",
+   "icon": "🍭",
+   "from": 8351,
+   "to": 8400,
+   "rule": "꿀·물감·풍선·접힌 산책 깔개·세 갈래 칭찬·벌렁 귀방석·코도장",
+   "sheets": [],
+   "enter": "쿠키로 만든 집도 있네!",
+   "challenge": "🍭 도넛 관람차를 지나 케이크 성을 보자!",
+   "sticker": {
+    "name": "달콤한 마을",
+    "desc": "{name}가 사탕 집을 구경해!"
+   },
+   "img": "tall-candy-village",
+   "aspect": 7.1109
+  },
+  {
+   "id": "toy-land",
+   "world": "w10",
+   "name": "장난감 나라",
+   "icon": "🧸",
+   "from": 8401,
+   "to": 8450,
+   "rule": "장난감 상자·레일·털실·짝꿍 양말·방석으로 초대·세 장 돌봄 여정·코도장",
+   "sheets": [],
+   "enter": "블록 대문이 알록달록해!",
+   "challenge": "🧸 팽이와 장난감 기차를 보고 성에 가자!",
+   "sticker": {
+    "name": "장난감 성 여행",
+    "desc": "{name}가 신나는 놀이를 봐!"
+   },
+   "img": "tall-toy-land",
+   "aspect": 7.1109
+  },
+  {
+   "id": "starlight-hill",
+   "world": "w10",
+   "name": "별빛 언덕",
+   "icon": "⭐",
+   "from": 8451,
+   "to": 8500,
+   "rule": "불 켜기·구름·바람·코끝 찾기·보송 수건·솔질 쿠션·코도장",
+   "sheets": [],
+   "enter": "별 열매가 반짝거려!",
+   "challenge": "⭐ 소원 우물과 달 호수를 지나 나무에 가자!",
+   "sticker": {
+    "name": "별열매 밤산책",
+    "desc": "{name}가 별빛을 올려다봐!"
+   },
+   "img": "tall-starlight-hill",
+   "aspect": 7.1109
+  },
+  {
+   "id": "rainbow-bridge",
+   "world": "w10",
+   "name": "무지개 다리",
+   "icon": "🌈",
+   "from": 8501,
+   "to": 8550,
+   "rule": "물감·풍선·잔디·굴다리 짝문·세 갈래 칭찬·접힌 산책 깔개·코도장",
+   "sheets": [],
+   "enter": "비가 그치니 무지개가 떠!",
+   "challenge": "🌈 꽃밭을 지나 함께 무지개 다리를 걷자!",
+   "sticker": {
+    "name": "함께 걷는 무지개",
+    "desc": "{name}과 나란히 걸은 길!"
+   },
+   "img": "tall-rainbow-bridge",
+   "aspect": 7.1109
+  }
+ ]
+}

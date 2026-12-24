@@ -1,0 +1,185 @@
+{
+ "_doc": "(12-22 K-655 · D-1401) 세계 9 「우주」 장소 — 숨긴 채(주소 손잡이로만 붙음 · src/ui-web/world9.ts · world10.ts). scripts/k655-maps.py install이 만든다(data/puzzle/pending/places.json의 w9 + 지도 img·aspect). 기본으로 켜는 것은 대표님 확인·퍼즐 전체 시험 뒤 본 세션이.",
+ "places": [
+  {
+   "id": "moon-base",
+   "world": "w9",
+   "name": "달 기지",
+   "icon": "🌙",
+   "from": 7551,
+   "to": 7600,
+   "rule": "풍선·얼음·상자·굴다리 짝문·짝꿍 양말·코끝 찾기·코도장",
+   "sheets": [],
+   "enter": "달에 내리니 발자국이 콕!",
+   "challenge": "🌙 온실 돔을 지나 달 기지로 걸어가자!",
+   "sticker": {
+    "name": "달나라 발자국",
+    "desc": "{name}가 달 위를 통통 걸어!"
+   },
+   "img": "tall-moon-base",
+   "aspect": 7.1109
+  },
+  {
+   "id": "mars-camp",
+   "world": "w9",
+   "name": "화성 캠프",
+   "icon": "⛺",
+   "from": 7601,
+   "to": 7650,
+   "rule": "모래·불 켜기·진흙·방석으로 초대·접힌 산책 깔개·세 장 돌봄 여정·코도장",
+   "sheets": [],
+   "enter": "온통 붉은 모래 언덕이야!",
+   "challenge": "🪐 탐사차와 감자 온실을 지나 탐사 기지에 가자!",
+   "sticker": {
+    "name": "붉은 별 캠프",
+    "desc": "{name}가 화성 풍경을 구경해!"
+   },
+   "img": "tall-mars-camp",
+   "aspect": 7.1109
+  },
+  {
+   "id": "space-station",
+   "world": "w9",
+   "name": "우주 정거장",
+   "icon": "🛰️",
+   "from": 7651,
+   "to": 7700,
+   "rule": "레일·바람·장난감 상자·굴다리 짝문·벌렁 귀방석·솔질 쿠션·코도장",
+   "sheets": [],
+   "enter": "둥둥 떠다니는 식당이네!",
+   "challenge": "🛰️ 재배실을 둘러보고 큰 우주 정거장에 닿자!",
+   "sticker": {
+    "name": "우주 정거장 견학",
+    "desc": "{name}가 둥근 창을 바라봐!"
+   },
+   "img": "tall-space-station",
+   "aspect": 7.1109
+  },
+  {
+   "id": "robot-factory",
+   "world": "w9",
+   "name": "로봇 공장",
+   "icon": "🤖",
+   "from": 7701,
+   "to": 7750,
+   "rule": "상자·종·레일·보송 수건·세 갈래 칭찬·짝꿍 양말·코도장",
+   "sheets": [],
+   "enter": "로봇 팔이 척척 움직여!",
+   "challenge": "🤖 조립대와 충전대를 구경하고 탑에 가자!",
+   "sticker": {
+    "name": "반짝 로봇 공장",
+    "desc": "{name}가 로봇 친구를 구경해!"
+   },
+   "img": "tall-robot-factory",
+   "aspect": 7.1109
+  },
+  {
+   "id": "future-city",
+   "world": "w9",
+   "name": "미래 도시",
+   "icon": "🏙️",
+   "from": 7751,
+   "to": 7800,
+   "rule": "풍선·불 켜기·종·코끝 찾기·방석으로 초대·세 장 돌봄 여정·코도장",
+   "sheets": [],
+   "enter": "하늘에 자동차가 떠 있어!",
+   "challenge": "🏙️ 농장탑과 물방울 집을 지나 탑을 보자!",
+   "sticker": {
+    "name": "미래 도시 산책",
+    "desc": "{name}가 하늘길을 바라봐!"
+   },
+   "img": "tall-future-city",
+   "aspect": 7.1109
+  },
+  {
+   "id": "comet-road",
+   "world": "w9",
+   "name": "혜성 길",
+   "icon": "☄️",
+   "from": 7801,
+   "to": 7850,
+   "rule": "바람·얼음·구름·접힌 산책 깔개·굴다리 짝문·벌렁 귀방석·코도장",
+   "sheets": [],
+   "enter": "얼음 꼬리가 반짝거려!",
+   "challenge": "☄️ 수정 숲을 지나 핼리 혜성을 만나자!",
+   "sticker": {
+    "name": "반짝 혜성길",
+    "desc": "{name}가 별가루 길을 걸어!"
+   },
+   "img": "tall-comet-road",
+   "aspect": 7.1109
+  },
+  {
+   "id": "saturn-ring",
+   "world": "w9",
+   "name": "토성 고리",
+   "icon": "🪐",
+   "from": 7851,
+   "to": 7900,
+   "rule": "레일·모래·큰 뼈다귀·솔질 쿠션·보송 수건·세 갈래 칭찬·코도장",
+   "sheets": [],
+   "enter": "고리가 빙글빙글 둘러졌어!",
+   "challenge": "🪐 얼음 징검돌을 지나 토성을 만나자!",
+   "sticker": {
+    "name": "토성 고리 산책",
+    "desc": "{name}가 큰 행성을 바라봐!"
+   },
+   "img": "tall-saturn-ring",
+   "aspect": 7.1109
+  },
+  {
+   "id": "alien-garden",
+   "world": "w9",
+   "name": "외계 정원",
+   "icon": "🌱",
+   "from": 7901,
+   "to": 7950,
+   "rule": "물감·잔디·꿀·짝꿍 양말·코끝 찾기·세 장 돌봄 여정·코도장",
+   "sheets": [],
+   "enter": "우산처럼 큰 버섯이야!",
+   "challenge": "🌱 별 열매 밭을 지나 일곱 빛 나무를 보자!",
+   "sticker": {
+    "name": "별열매 정원",
+    "desc": "{name}가 신기한 꽃을 구경해!"
+   },
+   "img": "tall-alien-garden",
+   "aspect": 7.1109
+  },
+  {
+   "id": "black-hole",
+   "world": "w9",
+   "name": "블랙홀 가장자리",
+   "icon": "🔭",
+   "from": 7951,
+   "to": 8000,
+   "rule": "구름·불 켜기·바람·굴다리 짝문·방석으로 초대·접힌 산책 깔개·코도장",
+   "sheets": [],
+   "enter": "보라 고리가 둥글게 돌아!",
+   "challenge": "🔭 망원경을 지나 소용돌이를 관찰해 보자!",
+   "sticker": {
+    "name": "보라 소용돌이",
+    "desc": "{name}가 먼 우주를 바라봐!"
+   },
+   "img": "tall-black-hole",
+   "aspect": 7.1109
+  },
+  {
+   "id": "galaxy-festival",
+   "world": "w9",
+   "name": "은하 축제",
+   "icon": "🎡",
+   "from": 8001,
+   "to": 8050,
+   "rule": "종·풍선·물감·벌렁 귀방석·세 갈래 칭찬·솔질 쿠션·코도장",
+   "sheets": [],
+   "enter": "별빛 놀이기구가 가득해!",
+   "challenge": "🎡 행성 풍선과 무대를 보고 관람차에 가자!",
+   "sticker": {
+    "name": "은하 축제 밤",
+    "desc": "{name}가 우주 축제를 즐겨!"
+   },
+   "img": "tall-galaxy-festival",
+   "aspect": 7.1109
+  }
+ ]
+}
