@@ -1,15 +1,58 @@
 {
+ "bee": {
+  "walk-side": 28
+ },
+ "check_shirt": {
+  "walk-side": 28
+ },
+ "chef_apron": {
+  "walk-side": 28
+ },
+ "denim_overall": {
+  "walk-side": 28
+ },
+ "dino_hoodie": {
+  "walk-side": 28
+ },
+ "dress_dots": {
+  "walk-side": 28
+ },
+ "hanbok": {
+  "walk-side": 28
+ },
  "hoodie_pink": {
   "m-breathe": 48,
   "m-earflap": 35,
   "m-hop": 69,
   "m-posture": 59,
   "m-shake": 35,
+  "run-back": 15,
+  "run-qfront": 17,
+  "run-side": 17,
   "spin": 47,
   "walk-back": 30,
   "walk-side": 28
  },
  "none": {
   "spin": 47
+ },
+ "pajamas": {
+  "walk-side": 28
+ },
+ "pirate_vest": {
+  "m-breathe": 48,
+  "m-shake": 35,
+  "run-back": 15,
+  "run-qfront": 17,
+  "run-side": 17,
+  "spin": 47,
+  "walk-back": 30,
+  "walk-side": 28
+ },
+ "raincoat": {
+  "walk-side": 28
+ },
+ "tuxedo_gray": {
+  "walk-side": 28
  }
 }
