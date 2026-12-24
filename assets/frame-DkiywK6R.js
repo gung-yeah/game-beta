@@ -1,1 +1,0 @@
-import{Pn as e,jn as t}from"./main-CDhIUJ7X.js";function n(n,r){let i=e(r);i.current=r,t(()=>{if(!n)return;let e=0,t=performance.now(),r=n=>{let a=(n-t)/1e3;t=n,i.current(a),e=requestAnimationFrame(r)};return e=requestAnimationFrame(r),()=>cancelAnimationFrame(e)},[n])}export{n as t};
