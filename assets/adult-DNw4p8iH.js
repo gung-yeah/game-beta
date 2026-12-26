@@ -1,0 +1,1 @@
+import"./ending-D_09asFS.js";function e(e){return e.adult??null}function t(t,n){return!!(e(t)&&n.ending)}function n(t,n){return e(t)?.paths.find(e=>n.ending&&e.rec.includes(n.ending))?.id??null}function r(t,n){return e(t)?.paths.find(e=>e.id===n.adult?.path)??null}function i(t,n,r){return e(t)?.paths.some(e=>e.id===r)?{...n,adult:{path:r}}:n}export{i as a,n as i,t as n,r,e as t};
