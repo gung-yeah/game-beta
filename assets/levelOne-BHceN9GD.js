@@ -1,0 +1,1 @@
+var e={id:1,title:`첫 간식 준비`,w:7,h:8,moves:12,colors:4,goals:[{kind:`collect`,color:0,n:12}],tip:`basic`};export{e as t};
