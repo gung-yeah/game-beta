@@ -1,0 +1,1 @@
+var e=null;function t(t,n){if(typeof window<`u`){if(e===null)try{e=new URLSearchParams(window.location.search).has(`debug`)}catch{e=!1}e&&(window.__play={game:t,get:n})}}export{t};

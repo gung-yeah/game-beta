@@ -1,0 +1,1 @@
+var e={puppy:.7,teen:.86,senior:1},t=t=>e[t?.split(`-`).pop()??``]??1;export{t};

@@ -1,0 +1,1 @@
+var e={n:48,ms:153.4,w:554,h:334,stand:[180,4.9,378.8,324.9],src:`2026-12-13_golden-new-adult-hoodie-spin360-video.mp4`,range:[4,177],back:.006,speed:1};export{e as t};

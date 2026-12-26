@@ -1,0 +1,1 @@
+var e=new URL(`marble-0-DWyW0s-D.webp`,import.meta.url).href;export{e as t};
