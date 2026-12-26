@@ -11,6 +11,9 @@ with Reserved Font Name 'Inter'.
 Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS),
 with Reserved Font Name 'M PLUS 1'.
 
+이 게임에는 게임에 쓰는 글자만 남긴 판이 들어 있고, 파일 안쪽 이름은 GoldenText로 바꾸었습니다.
+(Modified version: subset for this game, renamed to GoldenText.)
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 https://scripts.sil.org/OFL

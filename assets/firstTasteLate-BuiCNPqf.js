@@ -1,1 +1,0 @@
-import{t as e}from"./levelOne-BHceN9GD.js";import{d as t}from"./meta-Bv3qUwGB.js";import{P as n,T as r}from"./meta-CZptaTuX.js";import{t as i}from"./store-x3PMmcdq.js";import"./boardLateParts-C8-qzpBY.js";function a(a,o,s){return r(t,i(1,`보리`),1,!0,a,o,Date.now(),n(t,e.moves,s)).reward}export{a as firstReward};
