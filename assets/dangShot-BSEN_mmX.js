@@ -1,1 +1,0 @@
-import{ft as e}from"./HubEntry-_VQWvp-B.js";export{e as yardShot};
