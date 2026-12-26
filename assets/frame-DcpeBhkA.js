@@ -1,1 +1,0 @@
-import{Qn as e,tr as t}from"./main-Dtq_ksjN.js";function n(n,r){let i=t(r);i.current=r,e(()=>{if(!n)return;let e=0,t=performance.now(),r=n=>{let a=(n-t)/1e3;t=n,i.current(a),e=requestAnimationFrame(r)};return e=requestAnimationFrame(r),()=>cancelAnimationFrame(e)},[n])}export{n as t};
