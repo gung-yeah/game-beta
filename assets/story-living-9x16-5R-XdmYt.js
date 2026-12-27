@@ -1,0 +1,1 @@
+var e=new URL(`story-living-9x16-BbG3gKOK.webp`,import.meta.url).href;export{e as t};
