@@ -1,1 +1,0 @@
-var e=new URL(`living-room-Cakujnj7.webp`,import.meta.url).href;export{e as t};
