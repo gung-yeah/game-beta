@@ -1,0 +1,1 @@
+var e=new URL(`furn-ub_scale-DfnPp6wu.webp`,import.meta.url).href;export{e as t};

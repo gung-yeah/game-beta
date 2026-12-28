@@ -1,0 +1,1 @@
+var e=new URL(`world-map-CmjVJAY7.webp`,import.meta.url).href;export{e as t};
