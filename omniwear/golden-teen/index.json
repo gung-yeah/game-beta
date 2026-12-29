@@ -2,6 +2,9 @@
  "hoodie_pink": {
   "m-wag-b": 60
  },
+ "none": {
+  "spin": 47
+ },
  "pirate_vest": {
   "walk-side": 26
  }
