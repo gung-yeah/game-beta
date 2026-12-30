@@ -6,6 +6,23 @@
   "spin": 47
  },
  "pirate_vest": {
+  "fill-tired-side": 3,
+  "jump": 36,
+  "m-breathe": 115,
+  "m-eat-side": 59,
+  "m-jump": 37,
+  "m-lick": 34,
+  "m-posture": 101,
+  "m-tilt": 67,
+  "m-wag-b": 60,
+  "sleep": 67,
+  "slide": 65,
+  "spin": 47,
+  "still-front-lie": 1,
+  "still-front-sit": 1,
+  "still-puffy-jump": 24,
+  "walk-back": 17,
+  "walk-qfront": 20,
   "walk-side": 26
  }
 }
